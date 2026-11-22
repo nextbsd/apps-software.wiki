@@ -17,6 +17,9 @@ Every app shows its origin after its category:
 - Apps without an app icon, until their repository has one ([[App Icons]]).
 - Gershwin components that copy files into `/System` themselves ([[Building and Installing]]).
 
+## Shipped with Software
+The catalog and the icons of every listed app are bundled in Software.app: the store opens instantly and offline, and nothing is downloaded at launch. Adding an app is a PR to this repository (catalog entry plus icon); users get it with the next Software package through `pkg upgrade`. The icons sit in their own folder with a credits file naming each icon's project, source and license. They belong to their projects; Software's BSD license covers its own code.
+
 ## Format
 To decide in [#3](https://github.com/nextbsd/apps-software/issues/3): per app, its name, description, category, origin, source repository and path, how to build or fetch it, its icon, the libraries it needs, and its version. Where an app is in more than one source, one entry wins and the others are recorded as alternatives.
 
