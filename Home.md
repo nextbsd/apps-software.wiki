@@ -1,5 +1,3 @@
-> These are developer notes. To use NextBSD, see the [documentation](https://www.nextbsd.org/documentation/).
-
 # Software
 
 Software is NextBSD's app store: one place to find, install, update and remove GNUstep apps from Gershwin's Build.app catalog, gershwin-components and nu-gap. It is at the design stage; the plan is epic E43, [nextbsd/nextbsd#655](https://github.com/nextbsd/nextbsd/issues/655).
